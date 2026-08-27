@@ -19,7 +19,7 @@
 
 - 📫 How to reach me **s.nithish9698@gmail.com**
 
-- 📄 Know about my experiences [file:///D:/resume/2/Nithish_resume.pdf](file:///D:/resume/2/Nithish_resume.pdf)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1V7hID95i8CBMTHHPLWdAAreKCaUhDJIX/view?usp=sharing](https://drive.google.com/file/d/1V7hID95i8CBMTHHPLWdAAreKCaUhDJIX/view?usp=sharing)
 
 - ⚡ Fun fact **I enjoy turning complex problems into simple code, learning new technologies, and building projects that challenge me to think differently. 🚀**
 
