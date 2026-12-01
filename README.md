@@ -126,27 +126,27 @@
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=nithish7007&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+    <img src="https://trophy.ryglcloud.net/?username=nithish7007&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nithish7007&show_icons=true&theme=radical&hide_border=true" height="175" alt="Nithish GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithish7007&layout=compact&theme=radical&hide_border=true" height="175" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=nithish7007&show_icons=true&theme=radical&hide_border=true" height="175" alt="Nithish GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nithish7007&layout=compact&theme=radical&hide_border=true" height="175" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=nithish7007&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithish7007&theme=radical&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nithish7007&theme=react-dark&bg_color=191b1f&color=FECC33&line=FF3D7F&point=E2FF70&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+  <img src="https://github-activity-chart.vercel.app/graph?username=nithish7007&theme=react-dark&bg_color=191b1f&color=FECC33&line=FF3D7F&point=E2FF70&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
 </div>
 
 <br/>
